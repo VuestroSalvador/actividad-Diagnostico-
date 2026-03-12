@@ -1,0 +1,14 @@
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\bin\Debug\net8.0\DiagnosticoGarciaDElfabro.exe
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\bin\Debug\net8.0\DiagnosticoGarciaDElfabro.deps.json
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\bin\Debug\net8.0\DiagnosticoGarciaDElfabro.runtimeconfig.json
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\bin\Debug\net8.0\DiagnosticoGarciaDElfabro.dll
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\bin\Debug\net8.0\DiagnosticoGarciaDElfabro.pdb
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.AssemblyInfoInputs.cache
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.AssemblyInfo.cs
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.csproj.CoreCompileInputs.cache
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.dll
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\refint\DiagnosticoGarciaDElfabro.dll
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.pdb
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\DiagnosticoGarciaDElfabro.genruntimeconfig.cache
+C:\Users\Salvador\source\repos\DiagnosticoGarciaDElfabro\DiagnosticoGarciaDElfabro\obj\Debug\net8.0\ref\DiagnosticoGarciaDElfabro.dll
